@@ -18,4 +18,4 @@ The site uses relative asset paths so it works at a GitHub Pages project URL or 
 
 Each `project-point` link in `index.html` supplies its destination, project name, summary, and outbound link label. To add a project, duplicate a link and update those fields. The grid picks a slope on each page load and spaces the points evenly in document order. With JavaScript disabled, the points link directly to the projects.
 
-Now Arriving links to its storefront. Pasta Standards Manual links to its public GitHub repository. When the storefront has a public URL, update the corresponding destination and link label in `index.html`.
+Now Arriving links to its storefront. Pasta Standards Manual links to `pastastandardsmanual.com`.
